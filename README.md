@@ -10,7 +10,7 @@
 ---
 
 ## 🚀 About Me
-💻 Full-Stack MERN Developer with **1+ years experience**  
+💻 Full-Stack MERN Developer with **2+ years experience**  
 🎨 Passionate about creating **modern, responsive UI/UX**  
 📊 Skilled in **React.js, Node.js, Express, MongoDB, Tailwind CSS**  
 📚 Currently exploring **AI & Data Science**  
